@@ -1,3 +1,7 @@
+## Commits
+
+Read and follow the [commit guidelines](docs/commit-guidelines.md) before writing a commit message or deciding whether to amend.
+
 ## Agent skills
 
 ### Issue tracker
