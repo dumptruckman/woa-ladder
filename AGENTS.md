@@ -1,0 +1,13 @@
+## Agent skills
+
+### Issue tracker
+
+Use GitHub Issues for tickets and specs. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the default triage roles when labeling issues. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Use the single-context glossary and ADR layout. See `docs/agents/domain.md`.
