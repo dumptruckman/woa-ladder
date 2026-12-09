@@ -4,6 +4,10 @@ Read and follow the [commit guidelines](docs/commit-guidelines.md) before writin
 
 ## Agent skills
 
+### UI design
+
+Use [woa-ui-style](.agents/skills/woa-ui-style/SKILL.md) whenever this project makes or reviews a UI design decision.
+
 ### Issue tracker
 
 Use GitHub Issues for tickets and specs. See `docs/agents/issue-tracker.md`.
