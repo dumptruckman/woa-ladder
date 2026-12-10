@@ -8,7 +8,7 @@ Warriors of Ash runs a challenge-based Ladder tournament.
 A person whose Ladder participation follows them across name changes, changes of Discord account, and returns to the **Roster**.
 
 **Display Name**:
-The name the Ladder shows for a **Fighter**, based on their linked Discord account or set by an organizer.
+The name the Ladder shows for a **Fighter**, based on their linked Discord account or set by an **Organizer**.
 
 **Roster**:
 The group of **Fighters** with **Active** or **On leave** status.
@@ -23,7 +23,13 @@ The roster status of a **Fighter** who temporarily steps away from Ladder play a
 The roster status of a **Fighter** who has left the **Roster** and retains their Ladder history.
 
 **Member**:
-A person permitted to sign in to the Ladder as an organizer or through a Discord account linked to a **Fighter** on the **Roster**.
+A person permitted to sign in to the Ladder as an **Organizer** or through a Discord account linked to a **Fighter** on the **Roster**.
+
+**Organizer**:
+A **Member** with authority to manage Ladder records and view restricted Ladder information.
+
+**Admin**:
+An **Organizer** with authority to appoint and remove **Organizers** and other **Admins**.
 
 **Rank**:
 A numbered position in the Ladder standings.
@@ -32,16 +38,16 @@ A numbered position in the Ladder standings.
 The challenge availability of an **Active** **Fighter** who temporarily stops receiving challenges and keeps their **Rank**.
 
 **Rank Adjustment**:
-An organizer's move of a **Fighter** to a chosen **Rank**.
+An **Organizer**'s move of a **Fighter** to a chosen **Rank**.
 
 **Rank Reset**:
-An organizer's move of a **Fighter** to the bottom of the Ladder that restarts the fighter's **Inactivity Clock**.
+An **Organizer**'s move of a **Fighter** to the bottom of the Ladder that restarts the fighter's **Inactivity Clock**.
 
 **Inactivity Clock**:
 The count of days a ranked **Fighter** accrues toward an inactivity **Rank Reset**. A pending **Ranked Challenge** or **Challenge to a Goblin** pauses the clock.
 
 **Tournament Activity Reset**:
-A reset of the **Inactivity Clock** for all ranked **Fighters** on the **Roster**, effective on a date chosen by the organizer.
+A reset of the **Inactivity Clock** for all ranked **Fighters** on the **Roster**, effective on a date chosen by an **Organizer**.
 
 **Ranked Challenge**:
 A request for a Ladder bout issued by one ranked **Fighter** to another.
@@ -56,7 +62,7 @@ The **Fighter** who receives a **Ranked Challenge**.
 A Ladder bout between a **Challenger** and a **Defender**. It can end without a winner.
 
 **Legend Entry**:
-An item in the Ladder history. It can trace a **Ranked Challenge** through its outcome, record a standalone **Ranked Match**, or describe an organizer action.
+An item in the Ladder history. It can trace a **Ranked Challenge** through its outcome, record a standalone **Ranked Match**, or describe an **Organizer** action.
 
 **Rank Correction**:
 A **Rank Adjustment** that fixes an error in the Ladder standings as of a specified date.
