@@ -11,16 +11,25 @@ A person whose Ladder participation follows them across name changes, changes of
 The name the Ladder shows for a **Fighter**, based on their linked Discord account or set by an organizer.
 
 **Roster**:
-The group of **Fighters** currently participating in the Ladder.
+The group of **Fighters** with **Active** or **On leave** status.
 
 **Active**:
-The roster status of a **Fighter** who currently belongs to the **Roster**.
+The roster status of a **Fighter** who currently participates in the Ladder.
+
+**On leave**:
+The roster status of a **Fighter** who temporarily steps away from Ladder play and stays on the **Roster** without a **Rank**.
 
 **Removed**:
 The roster status of a **Fighter** who has left the **Roster** and retains their Ladder history.
 
+**Member**:
+A person permitted to sign in to the Ladder as an organizer or through a Discord account linked to a **Fighter** on the **Roster**.
+
 **Rank**:
 A numbered position in the Ladder standings.
+
+**Unavailable for challenges**:
+The challenge availability of an **Active** **Fighter** who temporarily stops receiving challenges and keeps their **Rank**.
 
 **Rank Adjustment**:
 An organizer's move of a **Fighter** to a chosen **Rank**.
@@ -29,7 +38,7 @@ An organizer's move of a **Fighter** to a chosen **Rank**.
 An organizer's move of a **Fighter** to the bottom of the Ladder that restarts the fighter's **Inactivity Clock**.
 
 **Inactivity Clock**:
-The count of days a ranked **Fighter** accrues toward an inactivity **Rank Reset**. A pending **Ranked Challenge** pauses the clock.
+The count of days a ranked **Fighter** accrues toward an inactivity **Rank Reset**. A pending **Ranked Challenge** or **Challenge to a Goblin** pauses the clock.
 
 **Tournament Activity Reset**:
 A reset of the **Inactivity Clock** for all ranked **Fighters** on the **Roster**, effective on a date chosen by the organizer.
@@ -53,4 +62,10 @@ An item in the Ladder history. It can trace a **Ranked Challenge** through its o
 A **Rank Adjustment** that fixes an error in the Ladder standings as of a specified date.
 
 **Chaos Goblin**:
-A tournament participant who may take part in Chaos Goblin encounters and is ineligible to hold a **Rank**.
+An **Active** **Fighter** in a role that cannot hold a **Rank**.
+
+**Goblin Attack**:
+An in-person declaration by a **Chaos Goblin** to fight a ranked **Fighter**.
+
+**Challenge to a Goblin**:
+A request for a Ladder bout issued by a ranked **Fighter** to a **Chaos Goblin**.
