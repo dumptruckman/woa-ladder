@@ -64,6 +64,9 @@ A Ladder bout between a **Challenger** and a **Defender**. It can end without a 
 **Legend Entry**:
 An item in the Ladder history. It can trace a **Ranked Challenge** through its outcome, record a standalone **Ranked Match**, or describe an **Organizer** action.
 
+**Voided Legend Entry**:
+A duplicate or erroneous **Legend Entry** that an **Organizer** has invalidated and retained in correction history.
+
 **Rank Correction**:
 A **Rank Adjustment** that fixes an error in the Ladder standings as of a specified date.
 
