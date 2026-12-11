@@ -35,7 +35,7 @@ An **Organizer** with authority to appoint and remove **Organizers** and other *
 A numbered position in the Ladder standings.
 
 **Unavailable for challenges**:
-The challenge availability of an **Active** **Fighter** who temporarily stops receiving challenges and keeps their **Rank**.
+The challenge availability of an **Active** ranked **Fighter** who temporarily steps away from Ladder encounters and keeps their **Rank**.
 
 **Rank Adjustment**:
 An **Organizer**'s move of a **Fighter** to a chosen **Rank**.
@@ -48,6 +48,9 @@ The count of days a ranked **Fighter** accrues toward an inactivity **Rank Reset
 
 **Tournament Activity Reset**:
 A reset of the **Inactivity Clock** for all ranked **Fighters** on the **Roster**, effective on a date chosen by an **Organizer**.
+
+**Encounter**:
+A **Ranked Challenge**, **Challenge to a Goblin**, or **Goblin Attack**, including its outcome when known. An Encounter can also be a standalone Ladder bout.
 
 **Ranked Challenge**:
 A request for a Ladder bout issued by one ranked **Fighter** to another.
@@ -62,7 +65,7 @@ The **Fighter** who receives a **Ranked Challenge**.
 A Ladder bout between a **Challenger** and a **Defender**. It can end without a winner.
 
 **Legend Entry**:
-An item in the Ladder history. It can trace a **Ranked Challenge** through its outcome, record a standalone **Ranked Match**, or describe an **Organizer** action.
+An item in the Ladder history that records an **Encounter** or an **Organizer** action.
 
 **Voided Legend Entry**:
 A duplicate or erroneous **Legend Entry** that an **Organizer** has invalidated and retained in correction history.
