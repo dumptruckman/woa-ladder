@@ -1,6 +1,6 @@
 ---
 name: prepare-tickets
-description: Save a WOA Ladder idea for later in GitHub, find captured ideas, or start refinement when a maintainer asks to create a ticket.
+description: Save a WOA Ladder idea for later, find captured ideas, start refinement for a new ticket, or break down a GitHub specification into tickets.
 ---
 
 # Prepare tickets
@@ -26,6 +26,11 @@ Keep lookup read-only. Do not start refinement.
 2. Keep only issues whose body contains the `## Captured idea` section. An ordinary ticket can have the same label.
 3. Return each issue link with the idea, context, sources, and open questions.
    If the lookup succeeds but finds no matches, report that there are no open captured ideas.
+
+## Break down a specification
+
+For a request to split a GitHub specification into tickets, follow the
+[specification breakdown guide](../../../docs/agents/spec-breakdown.md).
 
 ## Start a ticket
 
