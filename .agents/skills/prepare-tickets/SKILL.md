@@ -16,7 +16,7 @@ Capture the idea without an interview. An incomplete idea is enough.
 1. Choose a title that describes the idea.
 2. Start the body with the heading `## Captured idea`. Include the idea, available context, supplied sources, and open questions under that heading. Leave unresolved choices open.
 3. Create one open issue with `needs-refinement` as its only workflow state.
-4. Return the issue link and stop.
+4. Return only the issue link.
 
 ## Find captured ideas
 
@@ -30,7 +30,7 @@ Keep lookup read-only. Do not start refinement.
 ## Start a ticket
 
 Treat "create a ticket" as a request to refine by default.
-Do not publish a captured idea or mark the ticket ready.
+Skip idea capture. A request to create a ticket does not grant approval.
 
 1. Compare the request with the [readiness standard and ticket template](../../../docs/agents/ticket-readiness.md).
 2. Check the repository and linked decisions before you ask about gaps.
