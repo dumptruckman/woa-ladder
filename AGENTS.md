@@ -21,6 +21,7 @@ Neither `/to-spec` nor `/to-tickets` may apply `ready-for-agent`.
 
 - With `/to-spec`, label specifications for breakdown with `spec`.
 - With `/to-tickets`, label new implementation tickets with `needs-refinement`.
+  For a GitHub specification, follow the [specification breakdown guide](docs/agents/spec-breakdown.md).
 
 ### Domain docs
 
