@@ -1,6 +1,6 @@
 # Implementation ticket readiness
 
-A ticket is ready for independent review when a fresh agent can implement
+A ticket is ready for independent review when a new worker can implement
 one bounded outcome using the repository, the ticket, and its linked records.
 The maintainer settles choices that change the outcome. The worker chooses
 how to implement it. An open implementation blocker does not prevent review
@@ -44,7 +44,7 @@ Each acceptance criterion has an observable result and a way to verify it.
 
 ## Verification plan
 
-### Required before PR handoff
+### Required before pull request handoff
 
 - [Criterion or scenario name] [Check, fixtures, prerequisites, permitted environment, and existing command.]
   [Evidence and pass condition.]
@@ -56,8 +56,8 @@ Each acceptance criterion has an observable result and a way to verify it.
 
 ## Behavior scenarios
 
-Each materially distinct change to observable application behavior needs a
-named scenario in the GitHub issue. This includes bug fixes. Equivalent cases
+Each materially distinct change to observable application behavior, including
+a bug fix, needs a named scenario in the GitHub issue. Equivalent cases
 can share a scenario. Scenarios cover relevant variations, errors, exceptions,
 and privacy boundaries. Two reviewers should reach the same verdict from the
 expected result.
@@ -76,5 +76,5 @@ automation is impractical, a manual exception requires a reason, reproducible
 steps, and explicit maintainer approval.
 
 The [Roster verification decision](https://github.com/dumptruckman/woa-ladder/issues/45#issuecomment-7816750124)
-requires an isolated D1 test before PR handoff. The maintainer still owns
+requires an isolated D1 test before pull request handoff. The maintainer still owns
 the staging deployment and measurements after merge.

@@ -30,10 +30,10 @@ Keep lookup read-only. Do not start refinement.
 ## Start a ticket
 
 Treat "create a ticket" as a request to refine by default.
-Compare the request with the [readiness standard and ticket template](../../../docs/agents/ticket-readiness.md).
-Identify what the repository and linked decisions already settle before you ask about gaps.
-Do not publish a capture or mark the ticket ready.
+Do not publish a captured idea or mark the ticket ready.
 
-When you save a refinement draft for a captured idea, replace the `## Captured idea`
-section in the same issue. Preserve its context, sources, and unresolved questions.
-Keep the ticket in [refinement](../../../docs/agents/triage-labels.md#workflow-states).
+1. Compare the request with the [readiness standard and ticket template](../../../docs/agents/ticket-readiness.md).
+2. Check the repository and linked decisions before you ask about gaps.
+3. If you save a draft for a captured idea, replace the `## Captured idea` section in the same issue.
+   Preserve the idea, context, sources, and unresolved questions.
+   Keep the [`needs-refinement` label](../../../docs/agents/triage-labels.md#workflow-states).

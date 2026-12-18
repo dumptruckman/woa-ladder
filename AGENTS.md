@@ -20,7 +20,7 @@ When you create, split, refine, or evaluate implementation tickets, use the
 [readiness standard and ticket template](docs/agents/ticket-readiness.md).
 
 The [repository's label rules](docs/agents/triage-labels.md) override installed skill defaults.
-Neither of these skills may apply `ready-for-agent`.
+Neither `/to-spec` nor `/to-tickets` may apply `ready-for-agent`.
 
 - With `/to-spec`, label specifications for breakdown with `spec`.
 - With `/to-tickets`, label new implementation tickets with `needs-refinement`.
